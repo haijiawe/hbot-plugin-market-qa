@@ -20,7 +20,7 @@
 
 - 索引地址：https://haijiawe.github.io/hbot-plugin-market-qa/market.json
 - 公钥文件：`market-key.pub`（Ed25519 原始 32 字节公钥的 base64）
-- 插件：`qa-weather`（当前 v1.1.0）、`qa-echo`（v1.0.0）
+- 插件：`qa-weather`（当前 v1.2.0）、`qa-echo`（v1.0.0）
 
 两个插件都是纯声明式 QA 夹具，仅声明一个不会自动调用的 HTTP 测试工具（指向 example.com，权限 network）；除非手动试跑，否则不访问网络，也不执行命令。
 
