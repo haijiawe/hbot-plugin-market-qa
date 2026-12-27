@@ -5,7 +5,22 @@
   "version": "1.0.0",
   "description": "H-Bot 公网插件市场 QA 夹具；验证 HTTPS 同步、Ed25519 验签、安装与自动更新。",
   "enabled": true,
-  "permissions": [],
+  "permissions": [
+    "network"
+  ],
+  "tools": [
+    {
+      "id": "ping",
+      "label": "测试连通",
+      "description": "QA 测试工具；仅手动试跑时向 example.com 发送一次 GET 请求。",
+      "risk": "network",
+      "transport": {
+        "type": "http",
+        "url": "https://example.com/"
+      },
+      "timeoutMs": 5000
+    }
+  ],
   "category": "测试",
   "tags": [
     "QA",
@@ -13,6 +28,6 @@
   ],
   "author": "HBot QA",
   "homepage": "https://github.com/haijiawe/hbot-plugin-market-qa",
-  "readme": "这是 H-Bot 公网插件市场 QA 测试插件 `qa-weather`。\n\n- 用于验证索引下载、Ed25519 验签、SHA-256 校验、安装与同步自动更新链路。\n- 声明权限为空，不执行命令、不访问网络。",
+  "readme": "这是 H-Bot 公网插件市场 QA 测试插件 `qa-weather`。\n\n- 用于验证索引下载、Ed25519 验签、SHA-256 校验、安装与同步自动更新链路。\n- 仅声明一个不会自动调用的 HTTP 测试工具（指向 example.com）；除非手动试跑，否则不访问网络。",
   "changelog": "1.0.0：初始测试版。"
 }

@@ -14,9 +14,9 @@
       "author": "HBot QA",
       "homepage": "https://github.com/haijiawe/hbot-plugin-market-qa",
       "file": "qa-weather-1.0.0.json",
-      "sha256": "29d7b41cf9802086672d269978e4c1011fd6b9a2e4ab222b4b7463578e85e764",
-      "size": 1092,
-      "signature": "jwDwxz62BIAsUZMyR9QY/rWzaflsqic1xLCrwFFn4LB842a7MpWgKYPlPP2OPYop2V2NDcA2mHxE1KRGsiOnDw=="
+      "sha256": "bdb2da859820bbe39b73ccb398693ae16ec2dc79ef3212bcb26fc7ab2aa9a1c5",
+      "size": 1640,
+      "signature": "GyoVxOIE69R1kU4u0IHRw1n0198QUqGmd1RCglw1dmwkxLPy04UYFKbvchVfkbrwjRf4/oDLiCXnxEFgl1PyCA=="
     },
     {
       "id": "qa-echo",
@@ -31,9 +31,9 @@
       "author": "HBot QA",
       "homepage": "https://github.com/haijiawe/hbot-plugin-market-qa",
       "file": "qa-echo-1.0.0.json",
-      "sha256": "6dfcb437ca08f97b80b10219f746175c5ba570647d7e9f15f567297b91cd826e",
-      "size": 1077,
-      "signature": "6BYcH6ojzJELJ9mNae3+Z1mNcg7RaF/QEL23tQEzUgk9splXX7Y14EY5CVu5AzfwQoBGvO9YN7QvQ4CGLJSgBw=="
+      "sha256": "66b1a61de441de172e8f48e5ddbc7873aa216817752446de70bbbe2c8d72de57",
+      "size": 1625,
+      "signature": "k/GWpKxhTfvTuYOLeeo8eSW1s9Uu1LlvFtkVLknbS7PeTVlijdEXY99vSDHjfbw6kQZZK2ZoM4Gr7VOG0gV5Bg=="
     }
   ],
   "revoked": []
