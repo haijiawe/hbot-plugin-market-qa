@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "hbot.plugin/v1",
+  "id": "qa-weather",
+  "name": "测试天气",
+  "version": "1.0.0",
+  "description": "H-Bot 公网插件市场 QA 夹具；验证 HTTPS 同步、Ed25519 验签、安装与自动更新。",
+  "enabled": true,
+  "permissions": [],
+  "category": "测试",
+  "tags": [
+    "QA",
+    "公网市场"
+  ],
+  "author": "HBot QA",
+  "homepage": "https://github.com/haijiawe/hbot-plugin-market-qa",
+  "readme": "这是 H-Bot 公网插件市场 QA 测试插件 `qa-weather`。\n\n- 用于验证索引下载、Ed25519 验签、SHA-256 校验、安装与同步自动更新链路。\n- 声明权限为空，不执行命令、不访问网络。",
+  "changelog": "1.0.0：初始测试版。"
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "hbot.plugin-market/v1",
+  "plugins": [
+    {
+      "id": "qa-weather",
+      "name": "测试天气",
+      "version": "1.0.0",
+      "description": "H-Bot 公网插件市场 QA 夹具；验证 HTTPS 同步、Ed25519 验签、安装与自动更新。",
+      "category": "测试",
+      "tags": [
+        "QA",
+        "公网市场"
+      ],
+      "author": "HBot QA",
+      "homepage": "https://github.com/haijiawe/hbot-plugin-market-qa",
+      "file": "qa-weather-1.0.0.json",
+      "sha256": "29d7b41cf9802086672d269978e4c1011fd6b9a2e4ab222b4b7463578e85e764",
+      "size": 1092,
+      "signature": "jwDwxz62BIAsUZMyR9QY/rWzaflsqic1xLCrwFFn4LB842a7MpWgKYPlPP2OPYop2V2NDcA2mHxE1KRGsiOnDw=="
+    },
+    {
+      "id": "qa-echo",
+      "name": "测试回显",
+      "version": "1.0.0",
+      "description": "H-Bot 公网插件市场 QA 夹具；用于验证多个市场条目的列表、搜索与分类筛选。",
+      "category": "测试",
+      "tags": [
+        "QA",
+        "回显"
+      ],
+      "author": "HBot QA",
+      "homepage": "https://github.com/haijiawe/hbot-plugin-market-qa",
+      "file": "qa-echo-1.0.0.json",
+      "sha256": "6dfcb437ca08f97b80b10219f746175c5ba570647d7e9f15f567297b91cd826e",
+      "size": 1077,
+      "signature": "6BYcH6ojzJELJ9mNae3+Z1mNcg7RaF/QEL23tQEzUgk9splXX7Y14EY5CVu5AzfwQoBGvO9YN7QvQ4CGLJSgBw=="
+    }
+  ],
+  "revoked": []
+}
