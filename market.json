@@ -4,7 +4,7 @@
     {
       "id": "qa-weather",
       "name": "测试天气",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "H-Bot 公网插件市场 QA 夹具；验证 HTTPS 同步、Ed25519 验签、安装与自动更新。",
       "category": "测试",
       "tags": [
@@ -13,10 +13,10 @@
       ],
       "author": "HBot QA",
       "homepage": "https://github.com/haijiawe/hbot-plugin-market-qa",
-      "file": "qa-weather-1.0.0.json",
-      "sha256": "bdb2da859820bbe39b73ccb398693ae16ec2dc79ef3212bcb26fc7ab2aa9a1c5",
-      "size": 1640,
-      "signature": "GyoVxOIE69R1kU4u0IHRw1n0198QUqGmd1RCglw1dmwkxLPy04UYFKbvchVfkbrwjRf4/oDLiCXnxEFgl1PyCA=="
+      "file": "qa-weather-1.1.0.json",
+      "sha256": "005d2657f1adf46b8ddc04e1165720f64d32e61f0c8320e3f4631dcdb313c3a8",
+      "size": 1656,
+      "signature": "0DetXkRIai6jdnRWN42s40lSBhDrVbgcTFok/5LU/2JiuaSluXHOIxNaIgIWrJDWWz282N0zx0Add53RNDXNDg=="
     },
     {
       "id": "qa-echo",
